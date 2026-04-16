@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 app.use(cors({
-  origin: "https://internship-one-delta.vercel.app/",
+  origin: "https://internship-git-main-gv1678087-gmailcoms-projects.vercel.app",
   credentials: true
 }));
 
